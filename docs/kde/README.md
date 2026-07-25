@@ -1,14 +1,14 @@
 # KDE Methodology Documentation
 
-**Version**: 1.0.0
+**Version**: 2.0.0
 **Domain**: KDE Methodology (Human-Readable)
-**Purpose**: Engineering methodology and principles for DNP3 Influx Data Logger
+**Purpose**: Engineering methodology and principles for KDE projects
 
 ---
 
 ## Overview
 
-This directory contains the human-readable documentation for the Knowledge Discovery Engine (KDE) methodology used in DNP3 Influx Data Logger development.
+This directory contains the human-readable documentation for the Knowledge Discovery Engine (KDE) methodology used in KDE project development.
 
 The KDE provides:
 - Systematic investigation framework
@@ -21,7 +21,7 @@ The KDE provides:
 ```
 kde/
 ├── README.md              # This file
-├── methodology/           # AI-First methodology
+├── methodology/           # Development methodology
 │   └── AI-FIRST-METHODOLOGY.md
 ├── principles/            # Engineering principles
 ├── governance/            # Governance policies
@@ -34,7 +34,7 @@ kde/
 
 | Topic | Location | Purpose |
 |-------|----------|---------|
-| AI-First Methodology | [methodology/](methodology/) | Development approach |
+| Methodology | [methodology/](methodology/) | Development approach |
 | Engineering Principles | [principles/](principles/) | Core principles |
 | Governance | [governance/](governance/) | Policies and rules |
 | Runtime Concepts | [runtime-concepts/](runtime-concepts/) | Technical concepts |
@@ -45,7 +45,7 @@ kde/
 
 ### Evidence-Based Development
 
-DNP3 Influx Data Logger follows an evidence-based approach to software development:
+KDE projects follow an evidence-based approach to software development:
 
 1. **Investigation Before Implementation** — Every significant decision is investigated
 2. **KDE Governance** — All decisions pass through the Knowledge Discovery Engine
@@ -55,28 +55,13 @@ DNP3 Influx Data Logger follows an evidence-based approach to software developme
 ### Investigation Lifecycle
 
 ```
-┌─────────────────────────────────────────────────────────┐
-│                    INVESTIGATION                         │
-│  ┌─────────┐   ┌─────────┐   ┌─────────┐                │
-│  │ Research │ → │ Analyze │ → │ Conclude │               │
-│  └─────────┘   └─────────┘   └─────────┘                │
-└─────────────────────────────────────────────────────────┘
-                          │
-                          ▼
-┌─────────────────────────────────────────────────────────┐
-│                    HUMAN REVIEW                           │
-│  ┌─────────────┐   ┌─────────────┐                      │
-│  │  Approved  │ or │  Rejected   │                      │
-│  └─────────────┘   └─────────────┘                      │
-└─────────────────────────────────────────────────────────┘
-                          │
-                          ▼
-┌─────────────────────────────────────────────────────────┐
-│                    DECISION RECORD                        │
-│  ┌─────────────────────────────────────────┐            │
-│  │  Technology Decision Record (TDR)        │            │
-│  └─────────────────────────────────────────┘            │
-└─────────────────────────────────────────────────────────┘
+                    INVESTIGATION
+     Research → Analyze → Conclude
+                ↓
+           HUMAN REVIEW
+        Approved or Rejected
+                ↓
+        DECISION RECORD
 ```
 
 ---
@@ -99,7 +84,6 @@ DNP3 Influx Data Logger follows an evidence-based approach to software developme
 |--------------|----------|---------|
 | **Engineering Laboratory** | `laboratory/` | Evidence-based decisions and investigations |
 | **KDE Runtime** | `.kde/` | Runtime framework (not human-readable) |
-| **Application Docs** | `../application/` | Product documentation |
 
 ---
 
@@ -113,5 +97,4 @@ DNP3 Influx Data Logger follows an evidence-based approach to software developme
 
 ---
 
-*Per TREXA-INV-020*
-*Generated: 2026-07-24*
+*Generated: 2026-07-25*

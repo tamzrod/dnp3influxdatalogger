@@ -1,8 +1,8 @@
 # KDE Governance: Laboratory Artifact Naming Conventions
 
 **Document ID**: GOV-NAMING-001
-**Version**: 1.1.0
-**Date**: 2026-07-24
+**Version**: 2.0.0
+**Date**: 2026-07-25
 **Status**: APPROVED
 **Authority**: KDE Governance
 
@@ -20,30 +20,32 @@ This policy establishes mandatory naming conventions for all laboratory artifact
 
 | Artifact Type | Directory | Prefix | Example |
 |--------------|-----------|--------|---------|
-| Investigation | `investigations/` | `TREXA-INV-` | `TREXA-INV-012/` |
-| Experiment | `experiments/` | `TREXA-EXP-` | `TREXA-EXP-004/` |
+| Investigation (KDE) | `investigations/` | `KDE-INV-` | `KDE-INV-001/` |
+| Investigation (Project) | `investigations/` | `PROJECT-INV-` | `PROJECT-INV-001/` |
+| Experiment | `experiments/` | `PROJECT-EXP-` | `PROJECT-EXP-001/` |
 | Decision | `decisions/` | `TDR-` | `TDR-001.md` |
-| **Implementation** | `implementations/` | `TREXA-IMP-` | `TREXA-IMP-001/` |
-| Review | `reviews/` | `TREXA-REV-` | `TREXA-REV-001.md` |
-| Investigation (Legacy) | `*/LEGACY/` | Preserve original | `TREXA-INV-012.md` |
+| Implementation | `implementations/` | `PROJECT-IMP-` | `PROJECT-IMP-001/` |
+| Review | `reviews/` | `PROJECT-REV-` | `PROJECT-REV-001.md` |
 
 ### Rule 2: Directory Placement
 
 | Prefix | Valid Directory |
 |--------|-----------------|
-| `TREXA-INV-*` | `investigations/` |
-| `TREXA-EXP-*` | `experiments/` |
+| `KDE-INV-*` | `investigations/` |
+| `PROJECT-INV-*` | `investigations/` |
+| `PROJECT-EXP-*` | `experiments/` |
 | `TDR-*` | `decisions/` |
-| `TREXA-IMP-*` | `implementations/` |
-| `TREXA-REV-*` | `reviews/` |
+| `PROJECT-IMP-*` | `implementations/` |
+| `PROJECT-REV-*` | `reviews/` |
 
 ### Rule 3: ID Sequence
 
-- **Investigations**: Sequential `TREXA-INV-001`, `TREXA-INV-002`, etc.
-- **Experiments**: Sequential `TREXA-EXP-001`, `TREXA-EXP-002`, etc.
+- **Investigations (KDE)**: Sequential `KDE-INV-001`, `KDE-INV-002`, etc.
+- **Investigations (Project)**: Sequential `PROJECT-INV-001`, `PROJECT-INV-002`, etc.
+- **Experiments**: Sequential `PROJECT-EXP-001`, `PROJECT-EXP-002`, etc.
 - **Decisions**: Sequential `TDR-001`, `TDR-002`, etc.
-- **Implementations**: Sequential `TREXA-IMP-001`, `TREXA-IMP-002`, etc.
-- **Reviews**: Sequential `TREXA-REV-001`, `TREXA-REV-002`, etc.
+- **Implementations**: Sequential `PROJECT-IMP-001`, `PROJECT-IMP-002`, etc.
+- **Reviews**: Sequential `PROJECT-REV-001`, `PROJECT-REV-002`, etc.
 
 ---
 
