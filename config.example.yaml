@@ -1,0 +1,24 @@
+# DNP3 Influx Data Logger Configuration
+
+# DNP3 Outstation Connection
+outstation:
+  address: "192.168.1.100"  # Outstation IP address
+  port: 20000                # DNP3 port (default: 20000)
+
+# InfluxDB Connection
+influxdb:
+  url: "http://localhost:8086"  # InfluxDB server URL
+  org: "my-org"                 # InfluxDB organization
+  bucket: "dnp3"                 # InfluxDB bucket for measurements
+  token: "my-token"             # InfluxDB API token
+
+# Optional: Polling Configuration
+polling:
+  interval: 5s       # How often to poll the outstation
+  timeout: 30s       # Connection timeout
+
+# Optional: Data Point Configuration
+# points:
+#   - group: 30    # DNP3 variation group
+#     index: 0     # Point index
+#     name: "Analog Input 1"

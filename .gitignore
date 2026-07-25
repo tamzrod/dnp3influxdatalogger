@@ -1,0 +1,33 @@
+# Go
+# Binary (at root only)
+/dnp3influxdatalogger
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Output of the go coverage tool
+*.out
+coverage.html
+
+# Go workspace file
+go.work
+
+# Dependency directories
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Configuration (keep example)
+!config.example.yaml
+/config.yaml
+
+# KDE Bootstrap Archive (temporary during reset)
+kde_archive/
