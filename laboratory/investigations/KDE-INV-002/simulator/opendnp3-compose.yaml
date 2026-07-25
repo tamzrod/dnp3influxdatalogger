@@ -1,0 +1,40 @@
+# Docker Compose for DNP3 Outstation Simulation
+# 
+# This can be used to test Master implementations against
+# a reference outstation.
+#
+# Usage:
+#   docker-compose -f opendnp3-compose.yaml up -d
+#   docker logs dnp3-outstation-sim
+
+version: '3.8'
+
+services:
+  # opendnp3 Outstation Simulator
+  # Note: opendnp3 doesn't have a simple Docker image
+  # This is a placeholder for when a suitable simulator is available
+  
+  # Alternative: Use a simple Python-based DNP3 simulator
+  dnp3-simulator:
+    image: python:3.11-slim
+    container_name: dnp3-outstation-sim
+    ports:
+      - "20000:20000/tcp"
+    environment:
+      - DNP3_OUTSTATION_ID=1024
+      - DNP3_OUTSTATION_PORT=20000
+    volumes:
+      - ./simulator:/app
+    command: >
+      bash -c "pip install dnp3 && python /app/simulator.py"
+    networks:
+      - dnp3-net
+    healthcheck:
+      test: ["CMD", "python", "-c", "import socket; s=socket.socket(); s.connect(('localhost', 20000)); s.close()"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+
+networks:
+  dnp3-net:
+    driver: bridge
